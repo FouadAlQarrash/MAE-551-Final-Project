@@ -90,9 +90,7 @@ python -m src.ablation          # ablation study      (~8 min)
 
 ## Dataset
 
-The raw file `data/Concrete_Data.xls` is the original UCI spreadsheet. If it is missing,
-download it from <https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength> and
-place it in `data/`.
+The original UCI Concrete Compressive Strength dataset is included in `data/Concrete_Data.xls`. For users wishing to reproduce the results independently, the dataset is also publicly available at [the UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength).
 
 | Variable | Unit | Range |
 |---|---|---|
